@@ -116,3 +116,7 @@ conversion and names the row and column. Dates are written
 * `go test ./...` runs on any OS. It covers the type mapping, value
   conversion and the SQLite side. Opening an MDB needs Windows and the
   Access ODBC driver.
+
+## License
+
+MIT; see [LICENSE](LICENSE).
