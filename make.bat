@@ -17,7 +17,7 @@ echo usage: make [build^|test^|clean]
 exit /b 2
 
 :build
-go build -o whaa2sqlite.exe . || exit /b 1
+go build -trimpath -o whaa2sqlite.exe . || exit /b 1
 echo built whaa2sqlite.exe
 exit /b 0
 

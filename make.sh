@@ -9,7 +9,7 @@ cd "$(dirname "$0")"
 
 case "${1:-build}" in
 build)
-	GOOS=windows GOARCH=386 CGO_ENABLED=0 go build -o whaa2sqlite.exe .
+	GOOS=windows GOARCH=386 CGO_ENABLED=0 go build -trimpath -o whaa2sqlite.exe .
 	echo "built whaa2sqlite.exe"
 	;;
 test)
