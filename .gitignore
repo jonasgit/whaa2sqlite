@@ -1,0 +1,4 @@
+# build output
+*.exe
+# Jet lock files and scratch databases
+*.ldb
